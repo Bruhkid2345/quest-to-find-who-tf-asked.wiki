@@ -7,3 +7,4 @@ To install, go into releases
 go into the latest release (this is the latest release of the time i wrote this page) 
 ![image](https://user-images.githubusercontent.com/83349478/174162507-6be809ca-220d-459a-b83b-fcbdcdfd1924.png)
 click assets, and download the zip file, right click on the file and extract it, click on the exe app, and enjoy!
+NOTE: IF YOU ARE ON LINUX / MAC MAKE SURE YOU HAVE WINE INSTALLED, WITHOUT IT YOU CANT RUN IT.
