@@ -21,7 +21,7 @@ this a 2 block high wall, how do i know that? the lowest wall is the darkest, an
 ## **Trading with a merchant**
 Note: if it is a npc who you can take items out for free, it will have the same mechanics as the chest.
 ![image](https://user-images.githubusercontent.com/83349478/174170119-8d0f3a15-e144-4129-a1ee-9cf3353cb340.png)
-you can use /\ or \\/ to choose which option.
+you can use /\ or \\/ to choose which option. and hit enter to select it
 ### **buying**
 ![image](https://user-images.githubusercontent.com/83349478/174170241-92479982-aaea-4229-8fbc-11426dab7e0d.png)
 you can see how much bobux you have, your inventory (you are not scrolling through your inventory, but theirs), esc to go back, the description of the merchants item, the price of it, and the merchants inventory, to buy, make sure your inventory is not full and you have enough money to buy, if both of those are true, press enter to buy, you can hold ctrl if its stackable and choose the amount you want to buy, if the amount is higher then the item it it will just take the entire item, no extra.
