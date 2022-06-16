@@ -1,6 +1,6 @@
 Welcome to the quest-to-find-who-tf-asked wiki!
 this will be a guide on the items, blocks, how to play, installing, computer requirements, and entities and the world you are in!
-# **Getting started**
+# **Installing**
 First, your computer should be capable of running JAVA 17 (you do not need to install java, but your computer should be able to run it without lagging too much)
 To install, go into releases
 ![image](https://user-images.githubusercontent.com/83349478/174162411-75749eb6-2511-4e37-8813-6280f87a7cb7.png)
