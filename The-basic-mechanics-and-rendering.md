@@ -1,4 +1,4 @@
-# **THE MECHANICS****
+# **THE MECHANICS**
 ##  **How to play**
 ### **BASIC CONTROLS**
 by default, the controls are w a s d to move around, and left click to attack, right click to use / build, and enter to open a chest / talk to npc.
