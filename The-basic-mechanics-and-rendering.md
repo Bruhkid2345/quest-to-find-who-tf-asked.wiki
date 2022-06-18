@@ -16,9 +16,11 @@ In the Game, there will be some things to look at, on the top left it shows your
 dexterity is the defence you have by default, and your defence is dexterity plus your armor values, bobux is how rich you are, and then your weapon and shield. if a item is on stack 1, it will have a red backround, if its on stack 2, it has a blue backround, and if its equiped (armor / left hand / right hand) it will be yellow, left hand is called the shield and right hand is your weapon.
 ### **DISPLAYING THE 3D WORLD**
 since the world is 3d, you must see all blocks in a wall, so this is how to see them
+
 ![image](https://user-images.githubusercontent.com/83349478/174457901-b620be8b-5a96-499e-9865-b774bae03b97.png)
+
 the left wall is 2 blocks high, the middle is 1 block high, and the left is on the ground. how do i know that? 
-ton the left wall, a bit of it is brighter, thats the higher block, its trimmed so you can see the one under it, the middle one is darker then the left one and doesnt have any trims so its one block high, the last one is the darkest so its on the ground,
+on the left wall, a bit of it is brighter, thats the higher block, its trimmed so you can see the one under it, the middle one is darker then the left one and doesnt have any trims so its one block high, the last one is the darkest so its on the ground,
 thus allowing you to see all blocks in a wall, note:  if a block is being covered by blocks on all sides then it will not render, and you will only see the block on your worldz, this is to prevent the game from lagging to insane amounts, this is the same for blocks under you too! 
 ## **Trading with a merchant**
 Note: if it is a npc who you can take items out for free, it will have the same mechanics as the chest.
