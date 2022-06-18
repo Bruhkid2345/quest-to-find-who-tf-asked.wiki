@@ -33,5 +33,6 @@ you can see how much bobux you have, your inventory (you are not scrolling throu
 this will be the same as buying, but your selling it, you will only sell it for half the price though >:)
 ![image](https://user-images.githubusercontent.com/83349478/174170947-b2668c33-7a0c-4cee-bed7-8f640df4c6d0.png)
 ### **Using a chest**
+the left inventory is the chest, and the right one is yours
 to move from your inventory to the chests inventory, hold < to go the chest and > to the player, and click M To move the item, enter will exit the chest, you can also use the stack amount for this. 
 ![image](https://user-images.githubusercontent.com/83349478/174171531-d232071a-db1d-4f14-ac54-dbc98ed05d61.png)
